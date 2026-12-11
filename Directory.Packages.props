@@ -20,6 +20,10 @@
          .config/dotnet-tools.json. -->
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="11.0.0" />
     <PackageVersion Include="Aspire.Microsoft.EntityFrameworkCore.SqlServer" Version="17.0.0" />
+    <!-- Transitive via the SQL Server stack (Aspire.Microsoft.EntityFrameworkCore.SqlServer and the
+         Aspire SQL Server hosting packages), which resolves 11.0.0; pinned above the vulnerable version
+         to clear NU1903 (GHSA-jhxf-6qff-p2jg, high severity). Drop once the parents resolve 11.0.1+. -->
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
     <PackageVersion Include="Scalar.AspNetCore" Version="2.4.7" />
     <PackageVersion Include="ErrorOr" Version="2.1.1" />
     <PackageVersion Include="Vogen" Version="8.0.7" />
