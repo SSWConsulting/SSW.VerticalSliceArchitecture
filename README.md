@@ -98,6 +98,7 @@ Read more on [SSW Rules to Better Vertical Slice Architecture](https://www.ssw.c
 - [Docker](https://www.docker.com/get-started/) / [Podman](https://podman.io/get-started) / [OrbStack](https://orbstack.dev/)
 - [.NET 11 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/11.0)
 - [Aspire CLI](https://aspire.dev/get-started/install-cli/)
+- Optional, for AI coding agents: the [Aspire skills plugin](https://aspire.dev/get-started/aspire-skills/) (`aspire@aspire-skills`) is enabled for Claude Code in `.claude/settings.json`, so Claude Code fetches it from `microsoft/aspire-skills` through its own plugin system. For GitHub Copilot or OpenCode, or to enable it for all your repos, run `aspire agent init` and pick your agent and scope.
 - `dotnet-ef`, restored from the solution's tool manifest:
   ```bash
   dotnet tool restore
