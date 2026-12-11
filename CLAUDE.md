@@ -37,7 +37,7 @@ The rules describe the conventions; the skills in `.claude/skills/` run them. In
 | `add-entity` | Domain object, strongly typed ID, errors, spec, EF configuration, `DbSet`, the `VogenEfCoreConverters` registration, and the migration |
 | `add-slice` | One use case in its own folder — endpoint, request, response, validator, summary — plus the Feature and Group when it's the first slice, and its tests |
 | `add-adr` | An Architectural Decision Record in `docs/adr/` following the repo's Log4brains conventions |
-| `aspire` | Operating the AppHost through the Aspire CLI — start, wait, inspect resources, read logs and traces |
+| `aspire` | Operating the AppHost through the Aspire CLI — start, wait, inspect resources, read logs and traces. Not in `.claude/skills/`: it comes from the official Aspire plugin (`aspire@aspire-skills`), enabled in `.claude/settings.json` |
 | `bump-version` | Cuts a template release by bumping the version in `VerticalSliceArchitecture.nuspec` |
 
 Run `/add-entity` before `/add-slice` when the use case needs a domain type that doesn't exist yet.

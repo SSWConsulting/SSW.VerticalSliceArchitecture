@@ -40,5 +40,17 @@
       "Bash(aspire do:*)",
       "Bash(aspire secret:*)"
     ]
+  },
+  "extraKnownMarketplaces": {
+    "aspire-skills": {
+      "source": {
+        "source": "github",
+        "repo": "microsoft/aspire-skills"
+      },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "aspire@aspire-skills": true
   }
 }
